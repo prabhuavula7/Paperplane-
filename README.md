@@ -95,7 +95,7 @@ PaperPlane/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/prabhuavula7/Paperplane-
    cd PaperPlane
    ```
 
@@ -195,9 +195,7 @@ http://localhost:4000/api/notes
 ```json
 {
   "title": "string (required)",
-  "content": "string (required)",
-  "createdAt": "Date",
-  "updatedAt": "Date"
+  "content": "string (required)"
 }
 ```
 
@@ -378,10 +376,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **MongoDB** - For the flexible database
 - **Express.js** - For the minimal web framework
 
-## 📞 Support
+## Support
 
-- **Issues**: [GitHub Issues](https://github.com/prabhuavula7/paperplane/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/prabhuavula7/paperplane/discussions)
+- **Issues**: [GitHub Issues](https://github.com/prabhuavula7/paperplane-/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/prabhuavula7/paperplane-/discussions)
 - **Email**: prabhuavula7@gmail.com
 
 ---

@@ -1,0 +1,25 @@
+{
+  "name": "paperplane-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/server.js",
+    "dev": "nodemon src/server.js",
+    "prod": "node src/server.js"
+  },
+  "type": "module",
+  "keywords": ["notes", "api", "express", "mongodb", "mern"],
+  "author": "Your Name",
+  "license": "MIT",
+  "description": "Backend API for PaperPlane notes application",
+  "dependencies": {
+    "@upstash/ratelimit": "^2.0.6",
+    "@upstash/redis": "^1.35.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.17.2"
+  }
+}
